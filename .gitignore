@@ -1,0 +1,11 @@
+# Executables
+*.exe
+
+# Delphi compiled units
+*.dcu
+
+# Delphi backup/history files
+__history/
+
+# Logs
+*.log

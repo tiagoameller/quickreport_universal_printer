@@ -33,4 +33,13 @@ object frmMain: TfrmMain
     TabOrder = 1
     OnClick = btnPreviewClick
   end
+  object btnRawPrint: TButton
+    Left = 30
+    Top = 110
+    Width = 240
+    Height = 35
+    Caption = 'Raw GDI Print (no QR)'
+    TabOrder = 2
+    OnClick = btnRawPrintClick
+  end
 end
